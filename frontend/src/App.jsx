@@ -11,7 +11,7 @@ function UsersTable({ users, onWarn, onDelete, showDelete }) {
           <tr>
             <th>Позивний</th>
             <th>Рівень (Role)</th>
-            <th>⚠️ Warns</th>
+            <th> Warns</th>
             <th>Дії</th>
           </tr>
         </thead>
